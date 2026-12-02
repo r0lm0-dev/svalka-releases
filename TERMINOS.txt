@@ -1,0 +1,24 @@
+﻿ACUERDO DE USO DE SVALKA
+
+Lea este acuerdo antes de instalar. Al instalar o usar svalka usted acepta estas condiciones. Si no las acepta, no instale ni use el programa.
+
+1. Qué hace svalka
+svalka analiza el uso de disco y ayuda a liberar espacio. Puede enviar carpetas a la Papelera de reciclaje, vaciar la Papelera de una unidad y ejecutar comandos de limpieza conocidos (por ejemplo, borrar cachés de pip o npm). Cada una de estas acciones requiere su confirmación explícita.
+
+2. Sin garantías
+svalka se entrega "TAL CUAL", sin garantías de ningún tipo, expresas o implícitas, incluidas las de comerciabilidad, idoneidad para un fin determinado y ausencia de errores. El autor no garantiza que las detecciones, clasificaciones, tamaños o recomendaciones sean correctos o completos.
+
+3. Su responsabilidad
+Usted decide qué borrar y es responsable de cada acción que confirma. Antes de confirmar, revise la lista de rutas que muestra svalka. Mantenga copias de seguridad de la información importante. Vaciar la Papelera elimina de forma definitiva todo su contenido en esa unidad, incluidos elementos que ya estuvieran allí.
+
+4. Asistente de inteligencia artificial (opcional)
+El asistente está desactivado hasta que usted configure un proveedor y su propia clave. Sus respuestas y recomendaciones son orientativas, pueden contener errores y no constituyen asesoramiento profesional. El asistente no puede borrar nada por sí mismo: solo puede proponer acciones que usted debe confirmar. Al usarlo, svalka envía al proveedor que usted elija metadatos del escaneo (rutas con su carpeta de usuario oculta, tamaños y fechas), nunca el contenido de sus archivos. El uso del proveedor se rige por los términos y la política de privacidad de ese proveedor, y su costo corre por su cuenta.
+
+5. Limitación de responsabilidad
+En la máxima medida permitida por la ley aplicable, el autor no será responsable de ningún daño directo, indirecto, incidental, especial o consecuente, incluida la pérdida de datos, de tiempo o de beneficios, que resulte del uso o de la imposibilidad de uso de svalka, aun cuando se haya advertido de la posibilidad de tales daños.
+
+6. Datos
+svalka funciona en su equipo. Guarda localmente un registro de las operaciones de limpieza, un historial del espacio recuperado y, si usa el asistente, un registro de las herramientas que usó. Su clave de IA se guarda en el Administrador de credenciales de Windows.
+
+7. Cambios
+Estas condiciones pueden cambiar en versiones futuras; la versión incluida en cada instalador es la que rige para esa versión.
